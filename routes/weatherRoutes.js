@@ -4,7 +4,7 @@ const router = express.Router();
 const {
   getWeather,
   getCityInfo,
-  addWeatherObservation
+  postWeatherObservation
 } = require('../controllers/weatherController');
 
 const {
@@ -14,6 +14,6 @@ const {
 
 router.get('/weather', validateCityQuery, getWeather);
 router.get('/cities/:city', getCityInfo);
-router.post('/weather', validateWeatherBody, addWeatherObservation);
+router.post('/weather', validateWeatherBody, postWeatherObservation);
 
 module.exports = router;

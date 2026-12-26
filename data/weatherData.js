@@ -27,3 +27,5 @@ const weatherData = [
     windSpeedMps: 5.1,
     }
 ];
+
+module.exports = {weatherData};

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weather API App</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main class="container">
+    <section class="card">
+      <h1>Weather Lookup</h1>
+      <p class="subtitle">Check local sample weather observations</p>
+
+      <form id="weather-form" class="search-form" novalidate>
+        <input
+          type="text"
+          id="city-input"
+          name="city"
+          placeholder="Enter city (e.g. Astana)"
+          autocomplete="off"
+        >
+        <button type="submit">Search</button>
+      </form>
+
+      <div id="output"></div>
+    </section>
+  </main>
+
+  <template id="weather-template">
+    <div class="weather-result">
+      <div class="weather-header">
+        <h2 class="city-title"></h2>
+        <span class="sample-badge">Sample Data</span>
+      </div>
+      <p class="temp-row">
+        <span class="temperature"></span>
+        <span class="description"></span>
+      </p>
+      <ul class="details">
+        <li><strong>Humidity:</strong> <span class="humidity"></span>%</li>
+        <li><strong>Wind speed:</strong> <span class="wind"></span> m/s</li>
+        <li><strong>Coordinates:</strong> <span class="coords"></span></li>
+      </ul>
+    </div>
+  </template>
+
+  <template id="error-template">
+    <div class="error-box" role="alert"></div>
+  </template>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="/script.js"></script>
+</body>
+</html>

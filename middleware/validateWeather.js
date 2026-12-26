@@ -3,7 +3,7 @@ function validateCityQuery(req, res, next) {
 
     if (typeof city !== "string" || city.trim() === ""){
         return res.status(400).json({
-            error: '"City" parameter is required and must a non-empty string'
+            error: 'Query parameter "city" is required and must a non-empty string'
         })
     }
 

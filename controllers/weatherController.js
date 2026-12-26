@@ -1,4 +1,4 @@
-const weatherData = require('../data/weatherData');
+const {weatherData} = require('../data/weatherData');
 
 function getWeather(req, res){
     const cityQuery = req.query.city.trim().toLowerCase();
